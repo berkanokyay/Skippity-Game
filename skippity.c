@@ -1,5 +1,4 @@
-//Berkan Okyay 22011074 
-//video linki: https://youtu.be/Ipg6deQujoQ?si=WNl4X6qpw63zmGVf
+//Skippity Game
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
